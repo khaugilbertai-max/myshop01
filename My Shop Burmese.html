@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="my" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY SHOP | ဂရပ်ဖစ်ဒီဇိုင်းနှင့် ကွန်ပျူတာဝန်ဆောင်မှု</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            900: '#0c4a6e',
+                        },
+                        accent: {
+                            500: '#f97316',
+                            600: '#ea580c',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for smooth image loading and minor tweaks */
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+
+<body class="font-sans text-gray-800 antialiased bg-gray-50">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav border-b border-gray-100 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <a href="https://sites.google.com/view/myshop-services/" class="flex items-center gap-2">
+                        <div class="w-10 h-10 overflow-hidden rounded-lg flex items-center justify-center">
+                            <img src="https://lh3.googleusercontent.com/d/1uRj4VVfl22Xk7mb9iZ7Wj6KJZdbW4rOK"
+                                alt="My Shop Logo" class="w-full h-full object-cover">
+                        </div>
+                        <span class="font-bold text-xl tracking-tight text-brand-900">MY SHOP</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8 text-sm">
+                    <a href="https://sites.google.com/view/myshop-services/"
+                        class="text-gray-600 hover:text-brand-600 font-medium transition">ပင်မစာမျက်နှာ</a>
+                    <a href="https://sites.google.com/view/myshop-services/showcase"
+                        class="text-gray-600 hover:text-brand-600 font-medium transition">ပြခန်း</a>
+                    <a href="https://www.facebook.com/messages/t/930606106810904"
+                        class="hidden sm:block bg-brand-600 text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-brand-700">ဆက်သွယ်ရန်</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-brand-600 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-xl">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="https://sites.google.com/view/myshop-services/"
+                    class="block px-3 py-3 text-base font-medium text-gray-800 hover:bg-gray-50 rounded-md">ပင်မစာမျက်နှာ</a>
+                <a href="https://sites.google.com/view/myshop-services/showcase"
+                    class="block px-3 py-3 text-base font-medium text-gray-800 hover:bg-gray-50 rounded-md">ပြခန်း</a>
+                <a href="https://www.facebook.com/messages/t/930606106810904"
+                    class="block px-3 py-3 mt-4 text-base font-medium text-center text-white bg-brand-600 rounded-md">ဆက်သွယ်ရန်</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 lg:pt-40 lg:pb-28 bg-brand-900 overflow-hidden relative">
+        <!-- Decorative background elements -->
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden opacity-10 pointer-events-none">
+            <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-brand-500 blur-3xl"></div>
+            <div class="absolute bottom-0 left-1/4 w-64 h-64 rounded-full bg-accent-500 blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-1 gap-12 items-center">
+                <div class="text-center lg:text-left">
+                    <div
+                        class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-800 border border-brand-700 text-brand-100 text-[12px] mb-6">
+                        <span class="w-2 h-2 rounded-full bg-accent-500 animate-pulse"></span>
+                        လှိုက်လှဲစွာ ကြိုဆိုပါ၏ ...
+                    </div>
+                    <h1 style="line-height: 1.8"
+                        class="text-43xl sm:text-3xl lg:text-3xl font-extrabold text-white leading-tight mb-4">
+                        ခေတ်မီဒီဇိုင်းနှင့်
+                        <span style="color: white;"
+                            class="bg-clip-text bg-gradient-to-r from-brand-400 to-accent-400">ယုံကြည်စိတ်ချရသော
+                            နည်းပညာ ဝန်ဆောင်မှု</span>
+                    </h1>
+                    <p style="line-height: 1.8;"
+                        class="text-sm sm:text-sm text-brand-100 mb-8 max-w-8xl mx-auto lg:mx-0">
+                        ဆီးဘူး၊ ချယ်ရီကုန်းနှင့် ပီကင်း ဒေသခံများ၊ အဖွဲ့အစည်းများနှင့် လုပ်ငန်းရှင်များအတွက်
+                        အရည်အသွေးမြင့် ဂရပ်ဖစ်ဒီဇိုင်းနှင့် ကျွမ်းကျင်သော ကွန်ပျူတာဝန်ဆောင်မှုများ။
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start text-sm">
+                        <a href="https://www.facebook.com/messages/t/930606106810904"
+                            class="bg-brand-500 text-white px-8 py-3.5 rounded-full font-semibold hover:bg-brand-600 transition shadow-lg hover:shadow-brand-500/30 text-center flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-facebook-messenger"></i> ဆက်သွယ်ပါ
+                        </a>
+                        <a href="https://sites.google.com/view/myshop-services/showcase"
+                            class="bg-transparent border-2 border-brand-400 text-white px-8 py-3.5 rounded-full font-semibold hover:bg-brand-800 transition text-center">
+                            ကျွန်ုပ်တို့၏ ပြခန်း
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-brand-600 font-bold tracking-wide uppercase text-sm mb-2"></h2>
+                <h3 class="text-2xl md:text-2xl font-bold text-gray-900 mb-4">ကျွန်ုပ်တို့ အကြောင်း</h3>
+                <div class="w-20 h-1.5 bg-accent-500 mx-auto rounded-full mb-6"></div>
+                <p style="line-height: 1.8;" class="text-sm text-gray-600">
+                    MY SHOP ကို ဒေသခံများ နည်းပညာနှင့် ဒီဇိုင်းဝန်ဆောင်မှုများအတွက် ဝေးလံသောနေရာများသို့ သွားရန်မလိုဘဲ
+                    ကယန်းဒေသသို့ တိုက်ရိုက် မြို့ပြအဆင့် အရည်အသွေးများ ယူဆောင်လာစေရန် ဖန်တီးခဲ့ခြင်းဖြစ်သည်။
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="bg-brand-50 rounded-2xl p-8 border border-brand-100 hover:shadow-lg transition">
+                    <div
+                        class="w-14 h-14 bg-brand-100 text-brand-600 rounded-xl flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-4">ကျွန်ုပ်တို့၏ မျှော်မှန်းချက်</h4>
+                    <p style="line-height: 1.8;" class="text-sm text-gray-600 leading-relaxed">
+                        ဒေသခံများ၊ အဖွဲ့အစည်းများနှင့် လုပ်ငန်းရှင်များ၏ ဒစ်ဂျစ်တယ်ဘဝများကို ခေတ်မီဂရပ်ဖစ်ဒီဇိုင်းနှင့်
+                        ယုံကြည်စိတ်ချရသော ကွန်ပျူတာနည်းပညာများဖြင့် အရည်အသွေးမြင့်မားစွာ ပံ့ပိုးကူညီရန်။
+                    </p>
+                </div>
+                <div class="bg-orange-50 rounded-2xl p-8 border border-orange-100 hover:shadow-lg transition">
+                    <div
+                        class="w-14 h-14 bg-orange-100 text-accent-600 rounded-xl flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-4">ကျွန်ုပ်တို့၏ အခြေခံတန်ဖိုးများ</h4>
+                    <ul class="space-y-3 text-gray-600 text-sm">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check text-accent-500"></i>
+                            ဆန်းသစ်တီထွင်မှုနှင့် ဖန်တီးနိုင်စွမ်း</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check text-accent-500"></i>
+                            ယုံကြည်စိတ်ချရမှုနှင့် ယုံကြည်မှု</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check text-accent-500"></i> အရည်အသွေး
+                            ထူးချွန်မှု</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check text-accent-500"></i> လုံးဝ
+                            ရိုးသားဖြောင့်မတ်မှု</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div style="line-height: 1.8;" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-brand-600 font-bold tracking-wide uppercase text-sm mb-2"></h2>
+                <h3 class="text-3xl md:text-2xl font-bold text-gray-900 mb-4">ကျွန်ုပ်တို့၏ ဝန်ဆောင်မှုများ
+                </h3>
+                <div class="w-20 h-1.5 bg-brand-500 mx-auto rounded-full mb-6"></div>
+                <p style="line-height: 1.8;" class="text-l text-gray-600">သင်၏ ဒစ်ဂျစ်တယ်တည်ရှိမှုနှင့်
+                    ဟာ့ဒ်ဝဲလိုအပ်ချက်များအတွက်
+                    တစ်နေရာတည်းတွင် ဖြေရှင်းနိုင်သော နေရာ။</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div
+                    class="bg-white rounded-2xl shadow-md border border-gray-100 overflow-hidden hover:-translate-y-2 transition duration-300 hover:shadow-xl group">
+                    <div class="h-48 bg-gray-200 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-brand-900/60 z-10 group-hover:bg-brand-900/40 transition"></div>
+                        <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="ဂရပ်ဖစ်ဒီဇိုင်း"
+                            class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 z-20 flex items-center justify-center">
+                            <i class="fa-solid fa-pen-nib text-5xl text-white drop-shadow-lg"></i>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="text-xl font-bold text-gray-900 mb-4">ခေတ်မီ ဂရပ်ဖစ်ဒီဇိုင်း</h4>
+                        <ul style="line-height: 1.8;" class="space-y-3 text-gray-600 text-sm">
+                            <li class="flex items-start gap-3"><i
+                                    class="fa-solid fa-caret-right text-brand-500 mt-1"></i> <span><strong>အမှတ်တံဆိပ်
+                                        ဝိသေသ:</strong> ပရော်ဖက်ရှင်နယ် လိုဂို၊ လိပ်စာကတ်များနှင့်
+                                    စာခေါင်းစဉ်များ။</span>
+                            </li>
+                            <li class="flex items-start gap-3"><i
+                                    class="fa-solid fa-caret-right text-brand-500 mt-1"></i>
+                                <span><strong>စျေးကွက်ရှာဖွေရေး:</strong> ဆွဲဆောင်မှုရှိသော ဗီနိုင်းဗန်နာ၊
+                                    လက်ကမ်းစာစောင်များနှင့် ကတ်တလောက်များ။</span>
+                            </li>
+                            <li class="flex items-start gap-3"><i
+                                    class="fa-solid fa-caret-right text-brand-500 mt-1"></i>
+                                <span><strong>လူမှုကွန်ရက်:</strong> ခေတ်မီ Facebook ပို့စ်များနှင့်
+                                    ကာဗာဓာတ်ပုံများ။</span>
+                            </li>
+                            <li class="flex items-start gap-3"><i
+                                    class="fa-solid fa-caret-right text-brand-500 mt-1"></i>
+                                <span><strong>ပွဲလမ်းသဘင်များ:</strong> မင်္ဂလာဆောင်/လှူဒါန်းပွဲများအတွက်
+                                    စိတ်ကြိုက်ဖိတ်စာများနှင့် နောက်ခံများ။</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div
+                    class="bg-white rounded-2xl shadow-md border border-gray-100 overflow-hidden hover:-translate-y-2 transition duration-300 hover:shadow-xl group">
+                    <div class="h-48 bg-gray-200 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-brand-900/60 z-10 group-hover:bg-brand-900/40 transition"></div>
+                        <img src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="ကွန်ပျူတာဝန်ဆောင်မှုများ"
+                            class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 z-20 flex items-center justify-center">
+                            <i class="fa-solid fa-screwdriver-wrench text-5xl text-white drop-shadow-lg"></i>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="text-xl font-bold text-gray-900 mb-4">ယုံကြည်စိတ်ချရသော ကွန်ပျူတာနှင့် နည်းပညာ</h4>
+                        <ul style="line-height: 1.8;" class="space-y-3 text-gray-600 text-sm">
+                            <li class="flex items-start gap-3"><i
+                                    class="fa-solid fa-caret-right text-brand-500 mt-1"></i>
+                                <span><strong>ပြုပြင်ထိန်းသိမ်းမှု:</strong> လက်တော့/ဒက်စ်တော့ ပြုပြင်ခြင်း၊
+                                    သန့်ရှင်းရေးနှင့် အစိတ်အပိုင်း အစားထိုးခြင်း။</span>
+                            </li>
+                            <li class="flex items-start gap-3"><i
+                                    class="fa-solid fa-caret-right text-brand-500 mt-1"></i>
+                                <span><strong>ဆော့ဖ်ဝဲ:</strong> Windows တပ်ဆင်ခြင်း၊ စနစ်ထည့်သွင်းခြင်းနှင့်
+                                    အမှားရှာဖွေဖြေရှင်းခြင်း။</span>
+                            </li>
+                            <li class="flex items-start gap-3"><i
+                                    class="fa-solid fa-caret-right text-brand-500 mt-1"></i>
+                                <span><strong>အဆင့်မြှင့်တင်မှုများ:</strong> SSD နှင့် RAM အဆင့်မြှင့်တင်ခြင်းဖြင့်
+                                    ကွန်ပျူတာအဟောင်းများ မြန်ဆန်လာစေရန်။</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div
+                    class="bg-brand-900 rounded-2xl shadow-md border border-brand-800 overflow-hidden hover:-translate-y-2 transition duration-300 hover:shadow-xl relative md:col-span-2 lg:col-span-1">
+                    <div
+                        class="absolute top-0 right-0 bg-accent-500 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">
+                        Special Package </div>
+                    <div class="p-8 h-full flex flex-col justify-center">
+                        <div
+                            class="w-14 h-14 bg-brand-800 text-brand-100 rounded-xl flex items-center justify-center text-5xl mb-6">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-6">အထူး အသေးစားနှင့် အလတ်စား လုပ်ငန်းများအတွက်
+                            ပက်ကေ့ချ်များ</h4>
+
+                        <div style="line-height: 1.8;" class="space-y-6">
+                            <div class="bg-brand-800/50 p-4 rounded-xl border border-brand-700">
+                                <h5 class="font-bold text-white mb-1">စတင်တည်ထောင်သူ အမှတ်တံဆိပ်</h5>
+                                <p style="color: white;" class="text-brand-200 text-sm mb-3">လိုဂို၊ လိပ်စာကတ်နှင့်
+                                    Facebook
+                                    စနစ်ထည့်သွင်းခြင်း။</p>
+                                <p style="color: white;" class="text-accent-400 font-bold text-lg">၆၀,၀၀၀ ကျပ်</p>
+                            </div>
+
+                            <div class="bg-brand-800/50 p-4 rounded-xl border border-brand-700">
+                                <h5 class="font-bold text-white mb-1">ရုံးခန်း ပြုပြင်ထိန်းသိမ်းမှု</h5>
+                                <p style="color: white;" class="text-brand-200 text-sm mb-3">လစဉ်စစ်ဆေးခြင်း (ကွန်ပျူတာ
+                                    ၂၀ အထိ) နှင့် ဆော့ဖ်ဝဲ
+                                    ရှင်းလင်းခြင်း။</p>
+                                <p style="color: white;" class="text-accent-400 font-bold text-lg">၁၀၀,၀၀၀ ကျပ် / လ</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-brand-600 font-bold tracking-wide uppercase text-sm mb-2"></h2>
+                <h3 class="text-2xl md:text-2xl font-bold text-gray-900 mb-4">ဘာကြောင့် ကျွန်ုပ်တို့ကို ရွေးချယ်သင့်သလဲ?
+                </h3>
+                <div class="w-20 h-1.5 bg-accent-500 mx-auto rounded-full mb-6"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div
+                        class="w-20 h-20 mx-auto bg-brand-50 rounded-full flex items-center justify-center text-brand-600 text-3xl mb-6 shadow-inner">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-2">ဒေသဆိုင်ရာ ချဉ်းကပ်မှု</h4>
+                    <p style="line-height: 1.8;" class="text-gray-600 text-sm">ကယန်းယဉ်ကျေးမှု၊ အနုပညာပုံစံများနှင့်
+                        ဒေသခံအကြိုက်များကို
+                        နက်ရှိုင်းစွာ နားလည်သဘောပေါက်ထားသော ဒီဇိုင်းများ။</p>
+                </div>
+
+                <div class="text-center">
+                    <div
+                        class="w-20 h-20 mx-auto bg-brand-50 rounded-full flex items-center justify-center text-brand-600 text-3xl mb-6 shadow-inner">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-2">တစ်နေရာတည်းတွင် ဖြေရှင်းနိုင်</h4>
+                    <p style="line-height: 1.8;" class="text-gray-600 text-sm">သင့်အမှတ်တံဆိပ်ဒီဇိုင်းနှင့်
+                        ဟာ့ဒ်ဝဲ/ဆော့ဖ်ဝဲလိုအပ်ချက်များကို
+                        တစ်နေရာတည်းတွင် ကိုင်တွယ်ခြင်းဖြင့် အချိန်ကုန်သက်သာစေသည်။</p>
+                </div>
+
+                <div class="text-center">
+                    <div
+                        class="w-20 h-20 mx-auto bg-brand-50 rounded-full flex items-center justify-center text-brand-600 text-3xl mb-6 shadow-inner">
+                        <i class="fa-solid fa-handshake-simple"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-2">မျှတပြီး သတ်မှတ်ထားသော စျေးနှုန်း</h4>
+                    <p style="line-height: 1.8;" class="text-gray-600 text-sm">ကျွန်ုပ်တို့သည် ဝန်ဆောင်မှုအားလုံးအတွက်
+                        ရိုးသား၍
+                        ကျိုးကြောင်းဆီလျော်ပြီး စံသတ်မှတ်ထားသော စျေးနှုန်းများကို အာမခံပါသည်။ လျှို့ဝှက်ကြေးများ မရှိပါ။
+                    </p>
+                </div>
+
+                <div class="text-center">
+                    <div
+                        class="w-20 h-20 mx-auto bg-brand-50 rounded-full flex items-center justify-center text-brand-600 text-3xl mb-6 shadow-inner">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-2">ပြောင်းလွယ်ပြင်လွယ် ပံ့ပိုးမှု</h4>
+                    <p style="line-height: 1.8;" class="text-gray-600 text-sm">AnyDesk/TeamViewer မှတစ်ဆင့် အဝေးမှအကူအညီ
+                        သို့မဟုတ်
+                        ဟာ့ဒ်ဝဲပြုပြင်မှုများအတွက် နေရာကိုယ်တိုင်သွားရောက်ဝန်ဆောင်မှု။</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <section id="contact" class="bg-gray-900 pt-20 pb-10 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Branding -->
+                <div class="lg:col-span-1">
+                    <a href="https://sites.google.com/view/myshop-services/" class="flex items-center gap-2 mb-6">
+                        <div class="w-10 h-10 overflow-hidden rounded-lg flex items-center justify-center">
+                            <img src="https://lh3.googleusercontent.com/d/1fYlsQUTokttOydsiXS4pDwDjpS857DEC"
+                                alt="My Shop Logo" class="w-full h-full object-cover">
+                        </div>
+                        <span class="font-bold text-xl tracking-tight text-white">MY SHOP</span>
+                    </a>
+                    <p class="text-gray-400 text-sm mb-6 leading-relaxed text-sm">
+                        ကယန်းဒေသကို စွမ်းဆောင်နိုင်စေရန် ခေတ်မီဂရပ်ဖစ်ဒီဇိုင်းနှင့် ယုံကြည်စိတ်ချရသော
+                        ကွန်ပျူတာနည်းပညာဝန်ဆောင်မှုများ။
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="https://www.facebook.com/profile.php?id=61587659521647"
+                            class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-brand-500 hover:text-white transition">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="viber://chat?number=+959753462680"
+                            class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-brand-500 hover:text-white transition">
+                            <i class="fa-brands fa-viber"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service Areas -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-wider">ဝန်ဆောင်မှုပေးသော နေရာများ
+                    </h4>
+                    <ul class="space-y-3 text-gray-400 text-sm">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-brand-500"></i>
+                            ဆီးဘူး</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-brand-500"></i>
+                            ချယ်ရီကုန်း</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-brand-500"></i>
+                            ပီကင်း</li>
+                        <li class="mt-4 text-brand-400 italic">အမြန်ဆုံး၊ နေရာရောက် ဝန်ဆောင်မှုများ ရရှိနိုင်ပါသည်။</li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-wider">ဆက်သွယ်ရန်</h4>
+                    <ul class="space-y-4 text-gray-400 text-sm">
+
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-envelope mt-1 text-brand-500"></i>
+                            <div>
+                                <a href="mailto: myshop.services@protonmail.com"
+                                    class="text-white hover:text-brand-400 transition font-medium">Email</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-brands fa-viber mt-1 text-brand-500"></i>
+                            <div>
+                                <a href="viber://chat?number=+959753462680"
+                                    class="text-white hover:text-brand-400 transition font-medium">Viber</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-brands fa-facebook mt-1 text-brand-500"></i>
+                            <div>
+                                <a href="https://www.facebook.com/profile.php?id=61587659521647"
+                                    class="text-white hover:text-brand-400 transition font-medium">Facebook
+                                    Page</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-brands fa-facebook-messenger mt-1 text-brand-500"></i>
+                            <div>
+                                <a href="https://www.facebook.com/messages/t/930606106810904"
+                                    class="text-white hover:text-brand-400 transition font-medium">
+                                    Messenger</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Payments -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-wider">လွယ်ကူသော ငွေပေးချေမှုများ
+                    </h4>
+                    <p class="text-gray-400 text-sm mb-4">ကျွန်ုပ်တို့သည် အဆင်ပြေသော အွန်လိုင်းငွေပေးချေမှုနှင့်
+                        ငွေသားကို လက်ခံပါသည်။</p>
+                    <div class="flex gap-3">
+                        <div
+                            class="px-3 py-2 bg-gray-800 rounded border border-gray-700 text-white font-bold text-xs flex items-center gap-1">
+                            <i class="fa-solid fa-wallet text-blue-400"></i> KBZ Pay
+                        </div>
+                        <div
+                            class="px-3 py-2 bg-gray-800 rounded border border-gray-700 text-white font-bold text-xs flex items-center gap-1">
+                            <i class="fa-solid fa-building-columns text-yellow-400"></i> CB Pay
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="pt-8 border-t border-gray-800 text-center flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500 text-sm">
+                    &copy; 2024 MY SHOP - Graphic Design & Computer Service. All rights reserved.
+                </p>
+                <p class="text-gray-500 text-sm">
+
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- JavaScript for Mobile Menu & Navbar Scroll Effect -->
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Navbar blur effect on scroll
+        const nav = document.querySelector('nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md');
+                nav.classList.remove('shadow-sm');
+            } else {
+                nav.classList.remove('shadow-md');
+                nav.classList.add('shadow-sm');
+            }
+        });
+    </script>
+</body>
+
+</html>
